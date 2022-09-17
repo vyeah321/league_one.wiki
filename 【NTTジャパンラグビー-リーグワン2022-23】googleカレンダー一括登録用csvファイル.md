@@ -1,7 +1,7 @@
 ## 概要
 NTTジャパンラグビーラグビー リーグワン2022-23シーズンのスケジュールをgoogleカレンダーに一括登録するためのcsvファイルです。
 
-使い方で[https://calendar.google.com](https://calendar.google.com)をクリックしてgoogleカレンダーのスマホアプリが立ち上がる場合、リンクの長押しなどでWEBブラウザでリンク先を表示するとスマホでも登録できるはずです。
+使い方の説明にある[https://calendar.google.com/calendar...](https://calendar.google.com)をクリックしてgoogleカレンダーのスマホアプリが立ち上がる場合、リンクの長押しなどでWEBブラウザでリンク先を表示するとスマホでも登録できるはずです。
 
 ## 使い方
 1. 新しいカレンダーを作成する（任意）
