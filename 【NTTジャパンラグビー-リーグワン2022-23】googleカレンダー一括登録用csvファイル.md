@@ -25,4 +25,3 @@ NTTジャパンラグビーラグビー リーグワン2022-23シーズンのス
 スケジュール一覧](https://league-one.jp/content/schedule_table/div1)
 * [新しいカレンダーを作成する](https://support.google.com/calendar/answer/37095?hl=ja&ref_topic=10510242)
 * [Google カレンダーに予定を読み込む](https://support.google.com/calendar/answer/37118?hl=ja&co=GENIE.Platform%3DDesktop&oco=1)
-> 
